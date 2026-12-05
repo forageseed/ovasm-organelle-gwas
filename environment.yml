@@ -1,0 +1,17 @@
+name: ovasm-organelle-gwas
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - h5py
+  - gemma=0.98.5
+  - plink2
+  - blast=2.17.0

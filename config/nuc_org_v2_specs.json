@@ -1,0 +1,556 @@
+[
+  {
+    "name": "D_chr2_numt_copy_est",
+    "extra_cont": [],
+    "min_n": 150
+  },
+  {
+    "name": "D1_log2_pure_mt_nuc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "D1_log2_pure_pt_nuc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "D1_log2_pure_pt_mt_ratio",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_pure_core_rcv_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_S3S4_pure_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_S3S4_pure_class1_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_S3S4_pure_class2_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_L2_subcircle_decontam_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_S1S2_decontam_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_S3S4_decontam_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_S1S2_class1_only_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_L2_subcircle_class1_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_L2_subcircle_class2_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_own_topo_imbalance_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_large1_copy_resid_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B1_mt_large2_copy_resid_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B2_pt_pure_core_rcv_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B2_pt_SSC_over_LSC_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "B2_pt_IR_over_LSC_gc",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 150
+  },
+  {
+    "name": "C1_Blk1_6200bp_log2",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 250
+  },
+  {
+    "name": "C1_Blk1_6200bp_carrier_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 140
+  },
+  {
+    "name": "C1_Blk2_1544bp_log2",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 250
+  },
+  {
+    "name": "C1_Blk2_1544bp_carrier_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 140
+  },
+  {
+    "name": "C1_Blk3_417bp_log2",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 250
+  },
+  {
+    "name": "C1_Blk3_417bp_carrier_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 140
+  },
+  {
+    "name": "C1_Blk4_221bp_log2",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 250
+  },
+  {
+    "name": "C1_Blk4_221bp_carrier_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 140
+  },
+  {
+    "name": "C1_Node589_88bp_log2",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 250
+  },
+  {
+    "name": "C1_Node589_88bp_carrier_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 140
+  },
+  {
+    "name": "C1_Node938_88bp_log2",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 250
+  },
+  {
+    "name": "C1_Node938_88bp_carrier_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 140
+  },
+  {
+    "name": "C2_PtBlk1_190bp_carrier_stoich",
+    "extra_cont": [],
+    "min_n": 140
+  },
+  {
+    "name": "C2_PtNode643_carrier_stoich",
+    "extra_cont": [],
+    "min_n": 140
+  },
+  {
+    "name": "C2_PtNode2254_carrier_stoich",
+    "extra_cont": [],
+    "min_n": 140
+  },
+  {
+    "name": "C3_mt_pure_node429_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 180
+  },
+  {
+    "name": "C3_mt_pure_node405_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 180
+  },
+  {
+    "name": "C3_mt_pure_node777_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 180
+  },
+  {
+    "name": "C3_mt_pure_node850_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 180
+  },
+  {
+    "name": "C3_mt_pure_node555_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 180
+  },
+  {
+    "name": "C3_mt_pure_node938_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 180
+  },
+  {
+    "name": "C3_mt_pure_node367_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 180
+  },
+  {
+    "name": "C3_mt_pure_node595_stoich",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 180
+  },
+  {
+    "name": "A1_pe_cross_50_100",
+    "extra_cont": [
+      "A1_pe_exp_50_100",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A1_pe_cross_50_150",
+    "extra_cont": [
+      "A1_pe_exp_50_150",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A1_pe_cross_100_250",
+    "extra_cont": [
+      "A1_pe_exp_100_250",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A1_pe_cross_50_250",
+    "extra_cont": [
+      "A1_pe_exp_50_250",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A1_pe_cross_150_400",
+    "extra_cont": [
+      "A1_pe_exp_150_400",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A1_pe_cross_pure_50_100",
+    "extra_cont": [
+      "A1_pe_exp_pure_50_100",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 180
+  },
+  {
+    "name": "A1_pe_cross_pure_50_150",
+    "extra_cont": [
+      "A1_pe_exp_pure_50_150",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 180
+  },
+  {
+    "name": "A1_pe_cross_pure_50_250",
+    "extra_cont": [
+      "A1_pe_exp_pure_50_250",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 180
+  },
+  {
+    "name": "A5_rep_R011_pe_cross",
+    "extra_cont": [
+      "A5_rep_R011_pe_exp",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A5_rep_R023_pe_cross",
+    "extra_cont": [
+      "A5_rep_R023_pe_exp",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A5_rep_R021_pe_cross",
+    "extra_cont": [
+      "A5_rep_R021_pe_exp",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A5_rep_R030_pe_cross",
+    "extra_cont": [
+      "A5_rep_R030_pe_exp",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A5_rep_R019_pe_cross",
+    "extra_cont": [
+      "A5_rep_R019_pe_exp",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A5_rep_R024_pe_cross",
+    "extra_cont": [
+      "A5_rep_R024_pe_exp",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A5_rep_R014_pe_cross",
+    "extra_cont": [
+      "A5_rep_R014_pe_exp",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A5_rep_R015_pe_cross",
+    "extra_cont": [
+      "A5_rep_R015_pe_exp",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 200
+  },
+  {
+    "name": "A2_ectopic_branch_z_pure_cyto",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 250
+  },
+  {
+    "name": "A2_ectopic_branch_z_all_clean",
+    "extra_cont": [
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 250
+  },
+  {
+    "name": "A3_fork_777m_pure",
+    "extra_cont": [
+      "A3_fork_777m_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "A3_fork_173m_pure",
+    "extra_cont": [
+      "A3_fork_173m_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "A3_fork_588m_pure",
+    "extra_cont": [
+      "A3_fork_588m_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "A3_fork_610p_pure",
+    "extra_cont": [
+      "A3_fork_610p_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "A3_fork_515p_pure",
+    "extra_cont": [
+      "A3_fork_515p_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "A3_fork_359m_pure",
+    "extra_cont": [
+      "A3_fork_359m_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "A3_fork_91p_pure",
+    "extra_cont": [
+      "A3_fork_91p_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "A3_fork_290p_pure",
+    "extra_cont": [
+      "A3_fork_290p_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "A3_fork_657m_pure",
+    "extra_cont": [
+      "A3_fork_657m_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "A3_fork_326p_pure",
+    "extra_cont": [
+      "A3_fork_326p_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "A3_fork_125p_dec",
+    "extra_cont": [
+      "A3_fork_125p_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "A3_fork_296m_dec",
+    "extra_cont": [
+      "A3_fork_296m_reads",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 220
+  },
+  {
+    "name": "D3_mt_pure_cyto_het_share",
+    "extra_cont": [
+      "D3_mt_pure_sites_n",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 250
+  },
+  {
+    "name": "D3_mt_pure_cyto_ge2_frac",
+    "extra_cont": [
+      "D3_mt_pure_sites_n",
+      "D_chr2_numt_copy_est"
+    ],
+    "min_n": 250
+  },
+  {
+    "name": "D3_pt_pure_cyto_het_share",
+    "extra_cont": [
+      "D3_pt_pure_sites_n"
+    ],
+    "min_n": 250
+  }
+]

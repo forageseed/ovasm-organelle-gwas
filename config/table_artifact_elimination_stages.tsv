@@ -1,0 +1,7 @@
+stage	cohort	n	trait	lambda_gc	n_sig_outside_numt	min_p	lead	mechanism
+v1_lumped_machines_no_GC	ALL_745	745	B_pt_core_rcv	0.977	119	2.250298e-11	Chr5:14,053,320	Rare (<10 sample) instruments lumped + per-library PCR GC curvature
+v1_unlumped_all_machines_no_GC	ALL_745	745	B_pt_core_rcv	0.9667	60	1.047511e-10	Chr5:14,053,003	Within-machine per-library PCR/tagmentation GC slope heterogeneity
+v2_pure_cyto_quadratic_GC_detrend	EUR_NONCLONE	618	B2_pt_pure_core_rcv_gc	0.9975	0	3.9740710849873946e-07	none_significant	Eliminated by sample-level ridge quadratic GC + log(L) detrending
+v1_naive_subcircle_ratio	ALL_745	745	B_mt_subcircle_log2ratio	0.9781	2	4.89875e-09	Chr2:3,233,923	100% of S1/S2 sit inside polymorphic Chr2:3.20-3.55 Mb giant nuMt
+v2_positive_control_chr2_numt	EUR_NONCLONE	618	D_chr2_numt_copy_est	0.9971	0	1.1024645933445431e-07	Chr2:4,354,351 (unmasked peak)	Empirical Chr2 nuclear excess depth accurately maps cis insertion
+v1_USA_HPG1_clonal_lineage	ALL_745	745	C_mt_nonmajor_mean_share_nonuc	1.0177	1	5.153864e-09	Chr5:21,969,701	47/47 carriers in USA HPG1/MTc01 near-clonal clade (42 rare machines)
